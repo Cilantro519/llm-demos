@@ -1,0 +1,54 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maryland Election Results</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Maryland Gubernatorial Election Results</h1>
+      <p class="subtitle">Statewide Totals & County-by-County Breakdown</p>
+    </header>
+
+    <section class="card">
+      <h2>Statewide Totals</h2>
+      <p id="statewide-total-votes" class="total-badge"></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Candidate</th>
+            <th>Votes</th>
+            <th>Percentage</th>
+          </tr>
+        </thead>
+        <tbody id="statewide-body"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>County Results</h2>
+        <div class="select-wrapper">
+          <label for="county-select">Select County:</label>
+          <select id="county-select"></select>
+        </div>
+      </div>
+      <p id="county-total-votes" class="total-badge"></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Candidate</th>
+            <th>Votes</th>
+            <th>Percentage</th>
+          </tr>
+        </thead>
+        <tbody id="county-body"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
