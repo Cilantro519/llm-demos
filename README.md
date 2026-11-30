@@ -8,3 +8,5 @@ Finished result: https://cilantro519.github.io/llm-demos/md-results/
 
 PDF of Gemini Conversation: [How to Clone a Git Repository.pdf](https://github.com/user-attachments/files/35641334/How.to.Clone.a.Git.Repository.pdf)
 
+(I figured out how to clone the repository, I was just a little confused.)
+
